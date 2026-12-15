@@ -1,0 +1,62 @@
+--- Page 1 ---
+Acknowledgment Letter
+
+Dear BOM - Branch - 035
+
+Enclosed please find inward clearing along with detail of returned and authorized instruments
+processed by CPU.
+
+| Received From NIFT | 6 | 13,016,961.00 |
+| :--- | :--- | :--- |
+| Authorized Instruments | 6 | 13,016,961.00 |
+| Physical Attached | | |
+| Returned to NIFT Instruments | 0 | 0 |
+| | | |
+| CDR | 0 | 0 |
+
+Documents Attached for Branch - 035:
+
+* Physical Cheques
+* Authorized Report
+* Return Report
+* NIFT Scroll
+
+Please acknowledge upon receipt.
+
+Thanking you.
+
+Yours Truly,
+
+CPU Lahore.
+
+--- Page 2 ---
+Islamic
+Dated:19-11-2026
+
+Acknowledgment Letter
+
+Dear BOM - Branch - 035
+
+Enclosed please find inward clearing along with detail of returned and authorized instruments
+processed by CPU.
+
+| Received From NIFT | 36 | 85,613,039.16 |
+| :--- | :--- | :--- |
+| Authorized Instruments Physical Attached | 33 | 85,583,227.16 |
+| Returned to NIFT Instruments | 3 | 29,812.00 |
+| CDR | 0 | 0 |
+
+Documents Attached for Branch - 035:
+
+* Physical Cheques
+* Authorized Report
+* Return Report
+* NIFT Scroll
+
+Please acknowledge upon receipt.
+
+Thanking you.
+
+Yours Truly,
+
+CPU Lahore.

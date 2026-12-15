@@ -1,0 +1,244 @@
+--- Page 1 ---
+Exercise 1.1
+
+Q.1 Identify each of the following as a rational or irrational numbers:
+
+Solution:
+
+Rational numbers
+
+(i) 2.353535
+
+(ii) 0.6̄
+
+(ix) (15)/(4)
+
+(x) (2 - √(2))(2 + √(2))
+
+Irrational numbers
+
+(iii) 2.236067..
+
+(iv) √(7)
+
+(v) e
+
+(vi) π
+
+(vii) 5 + √(11)
+
+(viii) √(3) + √(13)
+
+Q.2 Represent the following numbers on number line:
+
+(i) √(2)
+
+Solution:
+
+√(2) can be located on the real line by geometric construction. Mark a perpendicular line of m(
+
+--- Page 2 ---
+Taking O as centre, draw an arc of radius m OB = √(2) Which cut the number line at P.
+We get point "P" representing √(2) on the
+number line
+So, |OP| = √(2)
+
+(ii) √(3)
+
+Solution:
+√(3) can be located on the real line by
+geometric method. Mark a line of m AB = 1
+unit at A, With centre at A draw an arc of
+radius 2 units above the line. From point B
+draw a perpendicular line segment so
+that it cuts the arc at C. Join A to C. We
+have a right-angled ΔABC in which
+m AB = 1 unit and m AC = 2 units. By using
+Pythagoras theorem.
+
+(m AC)^2 = (m AB)^2 + (m BC)^2
+
+(2)^2 = (1)^2 + (m BC)^2
+
+4 = 1 + (m BC)^2
+
+4 - 1 = (m BC)^2
+
+3 = (m BC)^2
+
+√((m BC)^2) = √(3)
+
+m BC = √(3)
+
+Now consider B is at 0. Taking B as centre,
+draw an arc of radius m BC = √(3) , which
+cut the number line at P. We get point "P"
+representing √(3) on the number line
+So, |BP| = √(3)
+
+(iii) 4(1)/(3)
+
+Solution:
+
+Point P represents 4(1)/(3) on the number line.
+
+(iv) -2(1)/(7)
+
+Solution:
+
+Point P represents -2(1)/(7) on the number line.
+
+(v) (5)/(8)
+
+Solution:
+
+--- Page 3 ---
+Point P represents (5)/(8) on the number line.
+
+(vi) 2 (3)/(4)
+
+Solution:
+
+Point P represents 2 (3)/(4) on the number line.
+
+Q.3 Express the following as a rational number (p)/(q) where p and q are integers and q ≠ 0 .
+
+(i) 0.bar(4)
+
+Solution:
+
+Let x = 0.bar(4)
+
+x = 0.4444... (i)
+
+Multiplying both sides by "10", we get
+
+10x = 10 (0.4444...)
+
+10x = 4.444... (ii)
+
+Subtracting eq.(i) from (ii)
+
+10x - x = (4.444...) - (0.4444...)
+
+9x = 4
+
+x = (4)/(9)
+
+⇒ 0.bar(4) = (4)/(9)
+
+(ii) 0.bar(37)
+
+Solution:
+
+Let x = 0.bar(37)
+
+x = 0.373737... (i)
+
+Multiplying both sides by "100"
+
+100x = 100 (0.373737...)
+
+100x = 37.373737... (ii)
+
+Subtracting eq.(i) from (ii)
+
+100x - x = (37.373737...) - (0.373737...)
+
+99x = 37
+
+x = (37)/(99)
+
+⇒ 0.bar(37) = (37)/(99)
+
+(iii) 0.bar(21)
+
+Solution:
+
+Let x = 0.bar(21)
+
+x = 0.21212121... (i)
+
+Multiplying both sides by "100"
+
+100x = 100 (0.21212121...)
+
+100x = 21.212121... (ii)
+
+Subtracting eq.(i) from (ii)
+
+100x - x = (21.212121...) - (0..21212121...)
+
+99x = 21
+
+x = (21)/(99) = (7)/(33)
+
+⇒ 0.bar(21) = (7)/(33)
+
+Q.4 Name the property used in the following.
+
+Solution:
+
+| Sr. No. | Property Name |
+| :--- | :--- |
+| (i) | (a + 4) + b = a + (4 + b) | Associative property w.r.t addition |
+| (ii) | √(2) + √(3) = √(3) + √(2) | Commutative property w.r.t addition |
+| (iii) | x - x = 0 | Additive Inverse |
+| (iv) | a(b + c) = a b + a c | Left distributive property of multiplication over addition. |
+| (v) | 16 + 0 = 16 | Additive Identity |
+| (vi) | 100 × 1 = 100 | Multiplicative identity |
+| (vii) | 4 × (5 × 8) = (4 × 5) × 8 | Associative property w.r.t multiplication |
+| (viii) | ab = ba | Commutative property w.r.t multiplication. |
+
+--- Page 4 ---
+5. Name the property used in the
+following:
+Solution:
+(i) - 3 < - 1 ⇒ 0 < 2
+Additive property of inequality
+(ii) If a < b then (1)/(a) > (1)/(b)
+Reciprocal property
+(iii) If a < b then a + c < b + c
+Additive property of inequality
+(iv) If ac < bc and c > 0 then a < b
+Cancellation property of inequality w.r.t
+multiplication.
+(v) If ac < bc and c < 0 then a > b
+Cancellation property of inequality w.r.t
+multiplication.
+(vi) Either a > b or a = b or a < b
+Trichotomy property
+6. Insert two rational numbers between
+(i) (1)/(3) and (1)/(4)
+Solution:
+Two rational numbers between (1)/(3) and (1)/(4)
+Average of (1)/(3) and (1)/(4) = ((1)/(3) + (1)/(4)) ÷ 2
+
+= [((4 + 3)/(12))] × (1)/(2)
+
+= (7)/(12) × (1)/(2) = (7)/(24)
+Now we find average of (1)/(3) and (7)/(24)
+Average of (1)/(3) and (7)/(24) = ((1)/(3) + (7)/(24)) ÷ 2
+
+= (8 + 7)/(24) × (1)/(2)
+
+= (15)/(24) × (1)/(2) = (15)/(48) = (5)/(16)
+Thus (5)/(16) and (7)/(24) are two rational numbers
+between (1)/(3) and (1)/(4).
+(ii) 3 and 4
+Solution:
+Two rational numbers between 3 and 4.
+Average of 3 and 4 = (3 + 4)/(2) = (7)/(2)
+
+Average of (7)/(2) and 4 = ((7)/(2) + 4) ÷ 2
+
+= ((7 + 8)/(2)) ÷ (2)/(1)
+
+= (15)/(2) × (1)/(2)
+
+= (15)/(4)
+Thus (7)/(2) and (15)/(4) are two rational numbers
+between 3 and 4.
+(iii) (3)/(5) and (4)/(5)
+Solution:
+Two rational numbers between (3)/(5) and

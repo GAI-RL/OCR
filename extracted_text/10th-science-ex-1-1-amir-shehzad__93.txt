@@ -1,0 +1,501 @@
+--- Page 1 ---
+(MATHEMATICS (SCIENCE GROUP)) : 10TH
+
+EXERCISE 1.1
+
+Question No 1:
+
+Write the following quadratic equations in the standard Form and point out pure quadratic equation
+
+(x + 7)(x - 3) = -7
+
+Solution : (x + 7)(x - 3) = -7
+
+x^2 - 3x + 7x - 21 = -7
+
+x^2 + 4x - 21 + 7 = 0
+
+x^2 + 4x - 14 = 0
+
+The standard form of Quadratic equation is:
+
+x^2 + 4x - 14 = 0
+
+(ii)
+
+(x^2 + 4)/(3) - (x)/(7) = 1
+
+Solution : (x^2 + 4)/(3) - (x)/(7) = 1
+
+(7(x^2 + 4) - 3x)/(21) = 1
+
+7x^2 + 28 - 3x = 21
+
+7x^2 - 3x + 28 - 21 = 0
+
+7x^2 - 3x + 7 = 0
+
+The standard form of Quadratic equation is:
+
+7x^2 - 3x + 7 = 0
+
+(iii)
+
+(x)/(x + 1) + (x + 1)/(x) = 6
+
+Solution : (x)/(x + 1) + (x + 1)/(x) = 6
+
+(x^2 + (x + 1)^2)/(x(x + 1)) = 6
+
+x^2 + x^2 + 1 + 2x = 6x(x + 1)
+
+2x^2 + 2x + 1 = 6x^2 + 6x
+
+0 = 6x^2 + 6x - 2x^2 - 2x - 1
+
+0 = 4x^2 + 4x - 1
+
+4x^2 + 4x - 1 = 0
+
+The standard form of Quadratic equation is
+
+4x^2 + 4x - 1 = 0
+
+(iv)
+
+((x + 4)/(x - 2)) - ((x - 2)/(x)) + 4 = 0
+
+Solution : ((x + 4)/(x - 2)) - ((x - 2)/(x)) + 4 = 0
+
+((x + 4)x - (x - 2)^2 + 4x(x - 2))/((x - 2)(x)) = 0
+
+(x + 4)x - [(x)^2 + (2)^2 - 2(x)(2)] + 4x^2 - 8x = 0(x - 2)(x)
+
+x^2 + 4x - x^2 - 4 + 4x + 4x^2 - 8x = 0
+
+4x^2 + 4x + 4x - 8x - 4 = 0
+
+4x^2 - 4 = 0
+
+4(x^2 - 1) = 0
+
+x^2 - 1 = 0
+
+So, x^2 - 1 = 0 is pure Quadratic equation
+
+(v)
+
+(x + 3)/(x + 4) - (x - 5)/(x) = 1
+
+Solution : (x + 3)/(x + 4) - (x - 5)/(x) = 1
+
+(x(x + 3) - (x + 4)(x - 5))/(x(x + 4)) = 1
+
+x^2 + 3x - (x^2 - 5x + 4x - 20) = 1x(x + 4)
+
+x^2 + 3x - (x^2 - 1x - 20) = x^2 + 4x
+
+x^2 + 3x - x^2 + 1x + 20 = x^2 + 4x
+
+3x + 1x + 20 = x^2 + 4x
+
+4x + 20 = x^2 + 4x
+
+x^2 + 4x - 4x - 20 = 0
+
+Written by Amir Shehzad 0343-4443214  1
+
+--- Page 2 ---
+EXERCISE
+
+--- Page 3 ---
+EXERCISE 1.1
+
+( \frac{x^2 + 1 + 2x + x^2}{x^2 + x} = \frac{25}{12} )
+
+( 12(2x^2 + 2x + 1) = 25(x^2 + x) )
+
+( 24x^2 + 24x + 12 = 25x^2 + 25x )
+
+( 0 = 25x^2 + 25x - 24x^2 - 24x - 12 )
+
+( 0 = x^2 + x - 12 )
+
+( x^2 + 4x - 3x - 12 = 0 )
+
+( x(x + 4) - 3(x + 4) = 0 )
+
+( (x + 4)(x - 3) = 0 )
+
+( x + 4 = 0 \quad x - 3 = 0 )
+
+( x = -4 \quad x = 3 )
+
+Solution set is ( \{3, -4\} )
+
+( (vi) \frac{2}{x - 9} = \frac{1}{x - 3} - \frac{1}{x - 4} )
+
+Solution : ( \frac{2}{x - 9} = \frac{1}{x - 3} - \frac{1}{x - 4} )
+
+( \frac{2}{x - 9} = \frac{(x - 4) - (x - 3)}{(x - 4)(x - 3)} )
+
+( \frac{2}{x - 9} = \frac{x - 4 - x + 3}{x^2 - 4x - 3x + 12} )
+
+( \frac{2}{x - 9} = \frac{-1}{x^2 - 7x + 12} )
+
+( 2(x^2 - 7x + 12) = -1(x - 9) )
+
+( 2x^2 - 14x + 24 = -x + 9 )
+
+( 2x^2 - 14x + x + 24 - 9 = 0 )
+
+( 2x^2 - 13x + 15 = 0 )
+
+( 2x^2 - 10x - 3x + 15 = 0 )
+
+( 2x(x - 5) - 3(x - 5) = 0 )
+
+( (x - 5)(2x - 3) = 0 )
+
+( x - 5 = 0 \quad 2x - 3 = 0 )
+
+( x = 5 \quad x = \frac{3}{2} )
+
+Solution set is ( \left\{5, \frac{3}{2}\right\} )
+
+Question no 3: Solve the following equations by using completing square
+
+( i ) ( 7x^2 + 2x - 1 = 0 )
+
+Solution : ( 7x^2 + 2x - 1 = 0 )
+
+Dividing each term by 7
+
+( \frac{7}{7}x^2 + \frac{2}{7}x - \frac{1}{7} = \frac{0}{7} )
+
+( x^2 + \frac{2}{7}x - \frac{1}{7} = 0 ) \quad ( Hint: \frac{2}{7} \times \frac{1}{2} = \frac{1}{7} )
+
+( (x)^2 + 2(x)\left(\frac{1}{7}\right) = \frac{1}{7} )
+
+Adding ( \left(\frac{1}{7}\right)^2 ) on both sides
+
+( (x)^2 + 2(x)\left(\frac{1}{7}\right) + \left(\frac{1}{7}\right)^2 = \frac{1}{7} + \left(\frac{1}{7}\right)^2 )
+
+( \left(x + \frac{1}{7}\right)^2 = \frac{1}{7} + \frac{1}{49} )
+
+( \left(x + \frac{1}{7}\right)^2 = \frac{7 + 1}{49} )
+
+( \left(x + \frac{1}{7}\right)^2 = \frac{8}{49} )
+
+Taking square root on both sides
+
+( \sqrt{\left(x + \frac{1}{7}\right)^2} = \pm \sqrt{\frac{8}{49}} )
+
+( \sqrt{\left(x + \frac{1}{7}\right)^2} = \pm \sqrt{\frac{4 \times 2}{49}} )
+
+( x + \frac{1}{7} = \pm \frac{2\sqrt{2}}{7} )
+
+( x = -\frac{1}{7} \pm \frac{2\sqrt{2}}{7} )
+
+( x = \frac{-1 \pm 2\sqrt{2}}{7} )
+
+S.S ( \left\{\frac{-1 \pm 2\sqrt{2}}{7}\right\} )
+
+Written by Amir Shehzad 0343-4443214 \quad 3
+
+--- Page 4 ---
+EXERCISE 1.1
+
+(ii) a x^2 + 4 x - a = 0
+
+Solution : a x^2 + 4 x - a = 0
+
+Dividing each term by a
+
+(a x^2)/(a) + (4 x)/(a) - (a)/(a) = 0
+
+x^2 + (4 x)/(a) - 1 = 0    H i n t ((4)/(a) × (1)/(2) = (2)/(a))
+
+(x)^2 + 2 (x) ((2)/(a)) = 1
+
+Ading ((2)/(a))^2 on both sides
+
+(x)^2 + 2 (x) ((2)/(a)) + ((2)/(a))^2 = 1 + ((2)/(a))^2
+
+(x + (2)/(a))^2 = 1 + (4)/(a^2)
+
+(x + (2)/(a
+
+--- Page 5 ---
+EXERCISE 1.1
+
+( \frac{l x^2}{l} + \frac{m x}{l} = -\frac{n}{l} )
+
+( x^2 + \frac{m}{l} x = -\frac{n}{l} )   ( \because (\frac{m}{l} \times \frac{1}{2} = \frac{m}{2l}) )
+
+Adding ( (\frac{m}{2l})^2 ) on both sides
+
+( (x)^2 + 2(x)(\frac{m}{2l}) + (\frac{m}{2l})^2 = -\frac{n}{l} + (\frac{m}{2l})^2 )
+
+( (x + \frac{m}{2l})^2 = -\frac{n}{l} + \frac{m^2}{4l^2} )
+
+( (x + \frac{m}{2l})^2 = \frac{-4ln + m^2}{4l^2} )
+
+Taking square root on both sides
+
+( \sqrt{(x + \frac{m}{2l})^2} = \sqrt{\frac{-4ln + m^2}{4l^2}} )
+
+( x + \frac{m}{2l} = \pm \frac{\sqrt{m^2 - 4ln}}{2l} )
+
+( x = -\frac{m}{2l} \pm \frac{\sqrt{m^2 - 4ln}}{2l} )
+
+( x = \frac{-m \pm \sqrt{m^2 - 4ln}}{2l} )
+
+( S.S \left\{ \frac{-m \pm \sqrt{m^2 - 4ln}}{2l} \right\} )
+
+---
+
+(v) 3x^2 + 7x = 0
+
+Solution : 3x^2 + 7x = 0
+
+Dividing each term by 3
+
+( \frac{3x^2}{3} + \frac{7}{3}x = 0 )   ( Hint \left(\frac{7}{3} \times \frac{1}{2} = \frac{7}{6}\right) )
+
+( (x)^2 + 2(x)(\frac{7}{6}) = 0 )
+
+Adding ( (\frac{7}{6})^2 ) on both sides
+
+( (x)^2 + 2(x)(\frac{7}{6}) + (\frac{7}{6})^2 = (\frac{7}{6})^2 )
+
+( (x + \frac{7}{6})^2 = \frac{49}{36} )
+
+Taking square root on both sides
+
+( \sqrt{(x + \frac{7}{6})^2} = \sqrt{\frac{49}{36}} )
+
+( x + \frac{7}{6} = \pm \frac{7}{6} )
+
+( x = -\frac{7}{6} \pm \frac{7}{6} )
+
+( x = \frac{-7 \pm 7}{6} )
+
+( x = \frac{-7-7}{6} )   ( x = \frac{-7+7}{6} )
+
+( x = \frac{-14}{6} )   ( x = \frac{0}{6} )
+
+( x = -\frac{7}{3} )   ( x = 0 )
+
+( S.S \left\{-\frac{7}{3}, 0\right\} )
+
+---
+
+(vi) x^2 - 2x - 195 = 0
+
+Solution : x^2 - 2x - 195 = 0
+
+( x^2 - 2x = 195 )   ( \because \left(2 \times \frac{1}{2} = 1\right) )
+
+( (x)^2 - 2(x)(1) = 195 )
+
+Adding ( (1)^2 ) on both sides
+
+( (x)^2 - 2(x)(1) + (1)^2 = 195 + (1)^2 )
+
+( (x - 1)^2 = 195 + 1 )
+
+( (x - 1)^2 = 196 )
+
+Taking square root on both sides
+
+Written by Amir Shehzad 0343-4443214   5
+
+--- Page 6 ---
+EXERCISE 1.1
+
+$\sqrt{ (x - 1)^2 } = \sqrt{196}$
+
+$x - 1 = \pm 14$
+
+$x = 1 \pm 14$
+
+$x = 1 - 14 \quad x = 1 + 14$
+
+$x = - 13 \quad x = 15$
+
+$S.S \{ - 13, 15 \}$
+
+$(vii) - x^2 + \frac{15}{2} = \frac{7}{2} x$
+
+$Solution: - x^2 + \frac{15}{2} = \frac{7}{2} x$
+
+$\frac{15}{2} = x^2 + \frac{7}{2} x$
+
+$x^2 + \frac{7}{2} x = \frac{15}{2} \quad \because \left(\frac{7}{2} \times \frac{1}{2} = \frac{7}{4}\right)$
+
+Adding $\left(\frac{7}{4}\right)^2$ on both sides
+
+$(x)^2 + 2(x) \left(\frac{7}{4}\right) + \left(\frac{7}{4}\right)^2 = \frac{15}{2} + \left(\frac{7}{4}\right)^2$
+
+$\left(x + \frac{7}{4}\right)^2 = \frac{15}{2} + \frac{49}{16}$
+
+$\left(x + \frac{7}{4}\right)^2 = \frac{120 + 49}{16}$
+
+$\left(x + \frac{7}{4}\right)^2 = \frac{169}{16}$
+
+$Taking \ square \ root \ on \ both \ sides$
+
+$\sqrt{\left(x + \frac{7}{4}\right)^2} = \sqrt{\frac{169}{16}}$
+
+$x + \frac{7}{4} = \pm \frac{13}{14}$
+
+$x = - \frac{7}{4} \pm \frac{13}{14}$
+
+$x = \frac{- 7 \pm 13}{4}$
+
+$x = \frac{- 7 - 13}{4} \quad x = \frac{- 7 + 13}{4}$
+
+$x = \frac{- 20}{4} \quad x = \frac{6}{4}$
+
+$x = - 5 \quad x = \frac{3}{2}$
+
+$S.S \left\{- 5, \frac{3}{2}\right\}$
+
+$(viii) x^2 + 17 x + \frac{33}{4} = 0$
+
+$Solution: x^2 + 17 x + \frac{33}{4} = 0$
+
+$x^2 + 17 x = - \frac{33}{4}$
+
+$(x)^2 + 2(x) \left(\frac{17}{2}\right) = - \frac{33}{4}$
+
+$Adding \left(\frac{17}{2}\right)^2 \ on \ both \ sides$
+
+$(x)^2 + 2(x) \left(\frac{17}{2}\right) + \left(\frac{17}{2}\right)^2 = - \frac{33}{4} + \left(\frac{17}{2}\right)^2$
+
+$\left(x + \frac{17}{2}\right)^2 = - \frac{33}{4} + \frac{289}{4}$
+
+$\left(x + \frac{17}{2}\right)^2 = \frac{- 33 + 289}{4}$
+
+$\left(x + \frac{17}{2}\right)^2 = \frac{256}{4}$
+
+$Taking \ square \ root \ on \ both \ sides$
+
+$\sqrt{\left(x + \frac{17}{2}\right)^2} = \sqrt{\frac{256}{4}}$
+
+$x + \frac{17}{2} = \pm \frac{16}{2}$
+
+$x = - \frac{17}{2} \pm \frac{16}{2}$
+
+Written by Amir Shehzad 0343-4443214 \quad 6
+
+--- Page 7 ---
+EXERCISE 1.1
+
+$x = \frac{- 17 \pm 16}{2}$
+
+$x = \frac{- 17 - 16}{2}$ , $x = \frac{- 17 + 16}{2}$
+
+$x = - \frac{33}{2}$ , $x = - \frac{1}{2}$
+
+$S.S \begin{Bmatrix} - \frac{33}{2} , x = - \frac{1}{2} \end{Bmatrix}$
+
+$(ix) 4 - \frac{8}{3x + 1} = \frac{3x^2 + 5}{3x + 1}$
+
+$Solution : 4 - \frac{8}{3x + 1} = \frac{3x^2 + 5}{3x + 1}$
+
+$4 = \frac{8}{3x + 1} + \frac{3x^2 + 5}{3x + 1}$
+
+$4 = \frac{3x^2 + 5 + 8}{3x + 1}$
+
+$4 (3x + 1) = 3x^2 + 5 + 8$
+
+$12x + 4 = 3x^2 + 13$
+
+$3x^2 + 13 - 12x - 4 = 0$
+
+$3x^2 - 12x + 9 = 0$
+
+$Dividing \ each \ term \ by \ 3$
+
+$\frac{3}{3} x^2 - \frac{12}{3} x + \frac{9}{3} = \frac{0}{3}$
+
+$x^2 - 4x + 3 = 0$
+
+$x^2 - 4x = - 3$
+
+$(x)^2 - 2(x) (2) = - 3$
+
+$Adding \ (2)^2 \ on \ both \ sides$
+
+$(x)^2 - 2(x) (2) + (2)^2 = - 3 + (2)^2$
+
+$(x - 2)^2 = - 3 + 4$
+
+$(x - 2)^2 = 1$
+
+$Taking \ square \ root \ on \ both \ sides$
+
+$\sqrt{(x - 2)^2} = \pm \sqrt{1}$
+
+$x - 2 = \pm 1$
+
+$x - 2 = - 1$ , $x - 2 = + 1$
+
+$x = 2 + 1$ , $x = 2 - 1$
+
+$x = 3$ , $x = 1$
+
+$S.S \{3, 1\}$
+
+$(x) 7(x + 2a)^2 + 3a^2 = 5a(7x + 23a)$
+
+$Solution : 7(x + 2a)^2 + 3a^2 = 5a(7x + 23a)$
+
+$7 \left(x^2 + 4a^2 + 4ax\right) + 3a^2 = 35ax + 115a^2$
+
+$7x^2 + 28a^2 + 28ax + 3a^2 - 35ax - 115a^2 = 0$
+
+$7x^2 - 35a + 28ax + 28a^2 + 3a^2 - 115a^2 = 0$
+
+$7x^2 - 7ax - 84a^2 = 0$
+
+$Dividing \ each \ term \ by \ 7$
+
+$\frac{7x^2}{7} - \frac{7ax}{7} - \frac{84a^2}{7} = 0$
+
+$x^2 - ax = 12a^2 \quad Hint \left(a \times \frac{1}{2} = \frac{a}{2}\right)$
+
+$Adding \left(\frac{a}{2}\right)^2 \ on \ both \ sides$
+
+$(x)^2 - 2(x)\left(\frac{a}{2}\right) + \left(\frac{a}{2}\right)^2 = 12a^2 + \left(\frac{a}{2}\right)^2$
+
+$\left(x - \frac{a}{2}\right)^2 = 12a^2 + \frac{a^2}{4}$
+
+$\left(x - \frac{a}{2}\right)^2 = \frac{48a^2 + a^2}{4}$
+
+$\left(x - \frac{a}{2}\right)^2 = \frac{49a^2}{4}$
+
+$Taking \ square \ on \ both \ sides$
+
+$\sqrt{\left(x - \frac{a}{2}\right)^2} = \sqrt{\frac{49a^2}{4}}$
+
+$\left(x - \frac{a}{2}\right) = \pm \frac{7a}{2}$
+
+Written by Amir Shehzad 0343-4443214
+
+--- Page 8 ---
+EXERCISE 1.1
+
+$x = \frac{a}{2} \pm \frac{7a}{2}$
+
+$x = \frac{a + 7a}{2}$ , $x = \frac{a - 7a}{2}$
+
+$x = \frac{8a}{2}$ , $x = \frac{-6a}{2}$
+
+$x = 4a$ , $x = -3a$
+
+Solution set is $\{4a, -3a\}$
+
+Written by Amir Shehzad 0343-4443214              8

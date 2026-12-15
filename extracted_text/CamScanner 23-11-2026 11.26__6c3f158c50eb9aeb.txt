@@ -1,0 +1,67 @@
+--- Page 1 ---
+How they trained the model:
+• Supervised fine tuning
+model learns to reproduce target
+output from image / Question / traning ex.
+target output:
+1) Grounded thinking 2) Final response.
+trace
+Parameters: updated visual layers +
+language model components.
+Batch size: 256, Deepseed Zero-2
+for distributed training
+• Reinforcement Fine tuning with GRPO:
+
+GRPO (Group Relative Policy Optimization)
+• Give the fine tuned model an image
+and question
+• Generate number of candidate
+outputs (8 outputs were in paper)
+• Score each output using
+
+--- Page 2 ---
+DATE
+correctness and visual grounding.
+Compare the scores within the
+groups and update the model
+to favor better performing
+outputs .
+
+Evaluation :
+1) Semantic Answer reward.
+closed
+• open / choice based : Answer correctness .
+• open : openBio LLM - 70B -
+semantic accuracy.
+
+2) Visual Grounding Reward
+• predicted no. of bounding box =
+ground truth number
+• mIoU > 0.75
+Semantic Ground Answr Semantic Loca
+1 1 ✔ ✔ ✔ box
+1 0 ✔ X
+0 1 ✔
+0 0 X X X
+
+--- Page 3 ---
+A-score
+44.14%
+84.31%
+74.83%
+83.03%
+85.98%
+
+Peformed - methodology:
+
+- Adapting a pretrained VLM to medical QA without adapting all the weights of LLM.
+- Medical VQA
+- Medical Report Generation.
+Input image
+↓
+EVA vision encoder (frozen)
+Extracts visual embeddings from image)
+↓
+Group 4 consecutive visual tokens
+Linear projection layer
+↓

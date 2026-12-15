@@ -1,0 +1,677 @@
+--- Page 1 ---
+EXERCISE 1.1 
+Question No 1: 
+Write the following quadratic equations in the 
+standard Form and point out pure quadratic 
+equation 
+)(
+)(
+21
+21 7
+Solution
+The standard form of Quadratic equation is: 
+(ii) 
+7(
+4)
+21
+28
+21
+28
+21
+Solution
+The standard form of Quadratic equation is: 
+(iii) 
+1)
+1)
+Solution x
+x x
+6 (
+1)
+x x
++ =
+−=
+The standard form of Quadratic equation is  
+−=
+(iv) 
+4)
+2)
+4 (
+2)
+2)( )
+4)
+(2)
+2( )(2)
+0(
+2)( )
+4(
+1)
+Solution
+x x
+S
+
+
+
+
+−=
+,
+o x
+is pure Quadratic equation
+−=
+(v) 
+3)
+4)(
+5)
+4)
+Solution x
+x x
+x x
+20)
+1 (
+4)
+20)
+20
+x x
+20
+20
+20
+(MATHEMATICS (SCIENCE GROUP)): 10TH
+
+--- Page 2 ---
+EXERCISE 1.1 
+20
+20
+is pure Quadratic equation
+(vi) 
+25
+12
+25
+12
+1)(
+3)
+2)(
+2)
+25
+2)(
+3)
+12
+3)
+4)
+25
+12
+Solution x
+3)
+4)
+25
+12
+25
+12
+12(2
+7)
+25(
+6)
+24
+96
+84
+25
+125
+150
+25
+24
+125
+96
+150
+84
+29
+66
+The standard form of Quadratic equation is: 
+29
+66
+Question no. 2 Solve by factorization 
+20
+20
+5)
+4(
+5)
+5)(
+4)
+{ 4,5}
+i x
+x x
+r
+or
+Solution set is
+( ) 3
+5)
+: 3
+ii
+y
+y y
+Solution
+y
+y
+y
+y
+y
+y
+(2
+5)
+0, 2
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+Solutionset is
+) 4
+32
+:4
+32
+32
+34
+17 (
+2)
+2(
+2)
+(17
+2)(
+2)
+2,17
+iii
+Solution
+x x
+Solution set is
+11
+152
+11
+152
+19
+152
+19)
+8(
+19)
+19
+19
+19, 8
+iv
+Solution x
+x x
+Solution set is
+25
+12
+25
+12
+1)
+25
+1)
+12
+v
+Solution
+x x
+
+--- Page 3 ---
+EXERCISE 1.1 
+1 2
+25
+12
+12(2
+1)
+25(
+24
+24
+12
+25
+25
+25
+25
+24
+24
+12
+12
+12
+4)
+3(
+4)
+4)(
+3)
+3, 4
+x x
+Solution set is
+9
+9
+4)
+3)
+9
+4)(
+3)
+9
+12
+9
+12
+2(
+12)
+1(
+9)
+24
+9
+24
+9
+13
+15
+10
+15
+2 (
+5)
+3(
+5)
+vi
+Solution x
+x x
+= −+
+5)(2
+3)
+5, 2
+Solution set is
+Question no 3: Solve the following equations by 
+using completing square  
+( ) 7
+:7
+i
+Solution
+−=
+−=
+Dividing each term by 7 
+7 1
+4 2
+2 2
+2 2
+2 2
+2 2
+= 
+
+
+
+
+
+--- Page 4 ---
+EXERCISE 1.1 
+ii ax
+a
+Solution ax
+a
+Dividing each term by a
+ax
+a
+a
+a
+a
+a
+a
+a
+a
+Ading
+a
+a
+a
+a
+a
+a
+a
+a
+−=
+= +
+= +
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+
+
+
+
+)11
+34
+:11
+34
+11
+iii
+Solution
+Dividing each term by
+11
+34
+11
+11
+11
+34
+34
+11
+11
+11
+11
+11
+11
+11
+11
+11
+11
+11
+289
+11
+11
+121
+33
+289
+11
+121
+256
+11
+121
+Adding both sides
+Taking
+256
+11
+121
+16
+11
+11
+16
+11
+11
+11 16
+11
+17 16
+17 16
+11
+11
+33
+11
+11
+11
+3,11
+square root on both sides
+iv lx
+mx
+n
+Solution lx
+mx
+n
+Dividing each term by l
+
+--- Page 5 ---
+EXERCISE 1.1 
+4ln
+4 n
+lx
+mx
+n
+l
+l
+l
+m
+n
+m
+m
+i
+l
+i
+l
+m
+l
+m
+m
+n
+m
+l
+l
+l
+l
+m
+n
+m
+l
+l
+l
+m
+m
+l
+l
+m
+l
+m
+l
+l
+
+4 n
+4 n
+4 n
+4 n
+m
+m
+l
+l
+l
+m
+m
+l
+l
+l
+m
+m
+l
+l
+m
+m
+l
+l
+
+
+
+
+( ) 3
+:3
+v
+Solution
+Dividing each term by
+x 
+36
+36
+,0
+−−
+−+
+195
+195
+195
+vi x
+Solution x
+
+( )( )
+195
+( )( ) ( )
+195
+195 1
+196
+
+--- Page 6 ---
+EXERCISE 1.1 
+196
+1 14
+1 14
+1 14
+13
+15
+13,15
+−= 
+= +
+15
+15
+15
+15
+15
+15
+16
+120
+16
+vii
+Solution
+
+169
+16
+169
+16
+13
+13
+7 13
+7 13
+7 13
+20
+5, 2
+−−
+−+
+33
+33
+33
+33
+33
+33
+289
+33
+289
+256
+viii x
+Solution x
+256
+16
+16
+
+--- Page 7 ---
+EXERCISE 1.1 
+16
+17 16
+16
+33
+33
+,
+( ) 4
+: 4
+4 3
+12
+13
+13 12
+12
+9
+12
+9
+ix
+Solution
+Dividing each term by
+( )( )
+( )( ) ( )
+= −+
+x −
+= −+
+x −
+2 1
+2 1
+3,1
+= +
+( ) 7
+23
+: 7
+23
+35
+115
+28
+28
+35
+115
+35
+28
+28
+115
+84
+84
+12
+a
+a
+a
+a
+Solution
+a
+a
+a
+a
+a
+ax
+a
+ax
+a
+a
+ax
+a
+ax
+a
+a
+ax
+a
+a
+a
+ax
+a
+Dividing each term by
+ax
+a
+ax
+a
+a
+2
+a
+12
+12
+a
+a
+a
+a
+a
+a
+a
+a
+48
+a
+a
+a
+a
+a
+Taking squareonboth sides
+a
+a
+a
+a
+
+--- Page 8 ---
+EXERCISE 1.1
+
+$x = \frac{a}{2} \pm \frac{7a}{2}$
+
+$x = \frac{a + 7a}{2}$ \quad $x = \frac{a - 7a}{2}$
+
+$x = \frac{8a}{2}$ \quad $x = \frac{-6a}{2}$
+
+$x = 4a$ \quad $x = -3a$
+
+Solution set is $\{4a, -3a\}$
+
+Written by Amir Shehzad 0343-4443214 \quad 8

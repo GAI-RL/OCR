@@ -1,0 +1,54 @@
+Mathematics Tenth, 2023 Group - I
+Science Group Lahore Board
+Time: 2.10 hrs. Essay Type Marks: 60
+
+PART - I
+
+Write short answers to any SIX (6) questions: 12
+[i] Define quadratic equation.
+[ii] Write in standard form
+(x + 4)/(x - 2) - (x - 2)/(x) + 4 = 0
+[iii] Solve: (2x + (1)/(2))^2 = (9)/(4)
+[iv] Find discriminant: 2x^2 - 7x + 1 = 0
+[v] Evaluate: (1 - ω - ω^2)^7
+[vi] Without solving, find the sum and the product of the roots of equation: 3x^2 + 7x - 11 = 0
+[vii] Find a, if the ratios a + 3 : 7 + a and 4 : 5 are equal.
+[viii] a ∝ (1)/(b^2) and a = 3, when b = 4, find a when b = 8.
+[ix] Find the third proportional to a^3, 3a^2.
+
+Q.3 Write short answers to any SIX (6) questions: 12
+[i] Define a rational fraction.
+[ii] Convert the following improper fraction into proper fraction (6x^3 + 5x^2 - 6)/(2x^2 - x - 1)
+[iii] If A = {2, 3, 5, 7}, B = {3, 5, 8} then find A ∪ B.
+[iv] If y = {-2, 1, 2} then make two binary relations for y × y.
+[v] Find a and b if (a - 4, b - 2) = (2, 1)
+[vi] Define a subset and give one example.
+[vii] Define standard deviation.
+[viii] Find the geometric mean of the observation 2, 4, 8 by using basic formula.
+[ix] Write two properties of arithmetic mean.
+
+Q.4 Write short answers to any SIX (6) questions: 12
+[i] Define coterminal angles.
+[ii] Convert (3π)/(4) into degrees.
+[iii] Find r when l = 52cm, θ = 45°.
+[iv] Prove that (1 - sinθ)(1 + sinθ) = cos^2 θ
+[v] Define obtuse angle.
+[vi] Define the length of the tangent.
+[vii] Define circumference of a circle.
+[viii] Define an arc of a circle.
+[ix] Divide any arc of any length into two equal parts.
+
+PART - II
+
+Note: Attempt THREE questions in all. But question No. 9 is compulsory.
+Q.5 (a) Solve the equation 2x^4 - 11x^2 + 5 = 0 4
+(b) Prove that : x^3 - y^3 = (x - y)(x - xy)(x - x^2 y) 4
+Q.6 (a) Find x in the proportion p^2 + pq + q^2 : x :: p^3 - q^3 : (p - q)^2 4
+(b) Resolve into partial fractions (x^2 - 3x + 1)/((x - 1)^2 (x - 2)) 4
+Q.7 (a) If U = {1, 2, 3, 4, ..... 10}, A = {1, 3, 5, 7, 9} and B = {1, 4, 7, 10} then verify A - B = A ∩ B' 4
+(b) Calculate the variance for the data: 10, 8, 9, 7, 5, 12, 8, 6, 8 4
+Q.8 (a) Prove that: secθ - cosθ = tanθ sinθ 4
+(b) Inscribe a circle in a triangle ABC with: |AB| = 5cm, |BC| = 3cm, |CA| = 3cm. 4
+Q.9 Prove that two chords of a circle which are equidistant from the centre, are congruent. 9
+OR
+Prove that the opposite angles of any quadrilateral inscribed in a circle are supplementary.

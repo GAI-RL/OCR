@@ -1,0 +1,73 @@
+Website: www.downloadclassnotes.com , E-mail: downloadclassnotes.com@gmail.com
+
+MATHEMATICS NOTES FOR 10TH CLASS (FOR ISLAMABAD)
+==================================================================================
+
+UNIT# 2
+QUADRATIC EQUATIONS
+
+EXERCISE# 2.1
+
+Q1: Write the following quadratic equation in standard form:
+i) (x + 2)(x - 3) = 5
+Sol:
+(x + 2)(x - 3) = 5
+x(x - 3) + 2(x - 3) = 5
+x^2 - 3x + 2x - 6 - 5 = 0
+x^2 - x - 11 = 0 Ans
+
+ii) (x - 5)^2 - (2x + 4)^2 = 7
+Sol:
+(x - 5)^2 - (2x + 4)^2 = 7
+(a - b)^2 = a^2 - 2ab + b^2
+(a + b)^2 = a^2 + 2ab + b^2
+(x^2 - 10x + 25) - (4x^2 + 16x + 16) = 7
+x^2 - 10x + 25 - 4x^2 - 16x - 16 = 7
+x^2 - 4x^2 - 10x - 16x + 25 - 16 - 7 = 0
+-3x^2 - 26x + 2 = 0
+-1(3x^2 + 26x - 2) = 0
+3x^2 + 26x - 2 = (0)/(-1) => 3x^2 + 26x - 2 = 0 Ans
+
+iii) x = x(x - 1)
+Sol:
+x = x(x - 1)
+x = x^2 - x => 0 = x^2 - x - x
+=> x^2 - 2x = 0 Ans
+
+Q2: Solve the following equations by factoring method.
+i) (x - 1)(x - 4) = 0
+Sol:
+(x - 1)(x - 4) = 0
+x - 1 = 0, x - 4 = 0
+x = 1, x = 4
+S.Set = {1, 4} Ans
+
+ii) x^2 - 2x + 1 = 0
+Sol:
+x^2 - 2x + 1 = 0
+sum = -2
+Product = +1
+x^2 - 1x - 1x + 1 = 0
+x(x - 1) - 1(x - 1) = 0
+(x - 1)(x - 1) = 0
+x - 1 = 0, x - 1 = 0
+x = 1, x = 1
+S.Set = {1} Ans
+
+iii) x^2 - 7x - 8 = 0
+Sol: -
+x^2 - 7x - 8 = 0
+Sum = -7 |-8
+Product = -8 |+1
+x^2 - 8x + 1x - 8 = 0
+x(x - 8) + 1(x - 8) = 0
+(x - 8)(x + 1) = 0 => x - 8 = 0, x + 1 = 0
+x = 8, x = -1
+S.Set = {8, -1} Ans
+
+iv) x^2 - 4x + 4 = (2x - 7)^2
+Sol:
+
+==================================================================================
+Visit www.downloadclassnotes.com for Notes, Old Papers, Home Tutors, Jobs, IT Courses & more.
+(Page 24 of 360)

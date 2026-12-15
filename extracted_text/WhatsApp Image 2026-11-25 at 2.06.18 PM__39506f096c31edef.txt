@@ -1,0 +1,6 @@
+Name | Math | Physics | Chemistry
+Ali | 78 | 81 | 69
+Sara | 92 | 88 | 95
+Usman | 64 | 70 | 58
+Hina | 85 | 91 | 87
+Bilal | 73 | 66 | 80
